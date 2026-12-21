@@ -1,0 +1,5 @@
+# Project exclude paths
+/1. Source/node_modules/
+/1. Source/node_modules/express/History.md
+/1. Source/node_modules/express/LICENSE
+/1. Source/node_modules/express/Readme.md

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav id="menu"></nav>
+  <main>
+    <header>
+      <div><h1>Привет, Артемка!</h1><p id="left"></p></div>
+      <span class="badge">🔥 <span id="streak"></span> дней</span>
+    </header>
+    <div class="grid">
+      <section class="card">
+        <h2>Калории за сегодня</h2>
+        <p class="big"><span id="eaten"></span> <small id="goal"></small></p>
+        <div id="bars"></div>
+      </section>
+      <section class="card">
+        <h2>Посчитать КБЖУ по описанию</h2>
+        <textarea id="text" rows="3" placeholder="2 яйца, овсянка 150 г(не гр) и банан"></textarea>
+        <select id="type">
+          <option>завтрак</option><option selected>обед</option><option>ужин</option><option>перекус</option>
+        </select>
+        <button id="count">Посчитать</button>
+        <button id="save">Сохранить</button>
+        <p id="result"></p>
+      </section>
+      <section class="card"><h2>Рацион за сегодня</h2><ul id="meals"></ul></section>
+      <section class="card"><h2>Рекомендация</h2><p id="advice"></p></section>
+    </div>
+  </main>
+  <script src="/menu.js"></script>
+  <script src="/main.js"></script>
+</body>
+</html>

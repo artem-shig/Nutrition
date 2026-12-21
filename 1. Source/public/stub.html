@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>В разработке</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav id="menu"></nav>
+  <main>
+    <h1 id="title"></h1>
+    <p class="card">Эта страница пока в разработке. <a href="/">Вернуться на главную</a></p>
+  </main>
+  <script src="/menu.js"></script>
+  <script>document.getElementById('title').textContent = pages[location.pathname];</script>
+</body>
+</html>
